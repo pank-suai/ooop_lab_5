@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>680</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Лабораторная работа №5 — Контейнерные классы</string>
+  </property>
+  <property name="font">
+   <font>
+    <pointsize>12</pointsize>
+   </font>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayoutMain">
+    <property name="leftMargin">
+     <number>12</number>
+    </property>
+    <property name="topMargin">
+     <number>12</number>
+    </property>
+    <property name="rightMargin">
+     <number>12</number>
+    </property>
+    <property name="bottomMargin">
+     <number>12</number>
+    </property>
+    <property name="spacing">
+     <number>10</number>
+    </property>
+
+    <!-- Заголовок: ФИО и группа -->
+    <item>
+     <widget class="QLabel" name="lblHeader">
+       <property name="text">
+        <string>Панков Василий Дмитриевич, группа М412</string>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>14</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+
+    <!-- Кнопки управления -->
+    <item>
+     <layout class="QHBoxLayout" name="layoutButtons">
+      <item>
+       <widget class="QPushButton" name="btnLoad">
+        <property name="text">
+         <string>Загрузить из файла</string>
+        </property>
+        <property name="minimumHeight">
+         <number>36</number>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnClear">
+        <property name="text">
+         <string>Очистить всё</string>
+        </property>
+        <property name="minimumHeight">
+         <number>36</number>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <!-- Кнопки заданий -->
+    <item>
+     <layout class="QHBoxLayout" name="layoutTasks">
+      <item>
+       <widget class="QPushButton" name="btnTask1">
+        <property name="text">
+         <string>Задание 1: Сортировка по индексам</string>
+        </property>
+        <property name="minimumHeight">
+         <number>36</number>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnTask2">
+        <property name="text">
+         <string>Задание 2: Произведение между max/min</string>
+        </property>
+        <property name="minimumHeight">
+         <number>36</number>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <!-- Таблицы: исходная и результирующая -->
+    <item>
+     <layout class="QHBoxLayout" name="layoutTables">
+      <property name="spacing">
+       <number>10</number>
+      </property>
+
+      <!-- Исходная коллекция -->
+      <item>
+       <layout class="QVBoxLayout" name="layoutSource">
+        <item>
+         <widget class="QLabel" name="lblSourceTitle">
+          <property name="text">
+           <string>Исходная коллекция</string>
+          </property>
+          <property name="font">
+           <font>
+            <pointsize>12</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tableSource">
+          <property name="columnCount">
+           <number>2</number>
+          </property>
+          <property name="selectionMode">
+           <enum>QAbstractItemView::SingleSelection</enum>
+          </property>
+          <property name="alternatingRowColors">
+           <bool>true</bool>
+          </property>
+          <column>
+           <property name="text">
+            <string>Индекс</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Значение</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+       </layout>
+      </item>
+
+      <!-- Результирующая коллекция -->
+      <item>
+       <layout class="QVBoxLayout" name="layoutResult">
+        <item>
+         <widget class="QLabel" name="lblResultTitle">
+          <property name="text">
+           <string>Результирующая коллекция</string>
+          </property>
+          <property name="font">
+           <font>
+            <pointsize>12</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tableResult">
+          <property name="columnCount">
+           <number>2</number>
+          </property>
+          <property name="selectionMode">
+           <enum>QAbstractItemView::SingleSelection</enum>
+          </property>
+          <property name="alternatingRowColors">
+           <bool>true</bool>
+          </property>
+          <column>
+           <property name="text">
+            <string>Индекс</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Значение</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+       </layout>
+      </item>
+
+     </layout>
+    </item>
+
+    <!-- Метка результата -->
+    <item>
+     <widget class="QLabel" name="lblResult">
+      <property name="text">
+       <string>Результат: —</string>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>13</pointsize>
+       </font>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignLeft|Qt::AlignVCenter</set>
+      </property>
+      <property name="wordWrap">
+       <bool>true</bool>
+      </property>
+      <property name="minimumHeight">
+       <number>40</number>
+      </property>
+      <property name="styleSheet">
+       <string>padding: 6px; background-color: #f0f0f0; border: 1px solid #ccc; border-radius: 4px;</string>
+      </property>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

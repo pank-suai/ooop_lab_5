@@ -74,7 +74,7 @@
     "writer": {
       "description": "Writes a report in Typst format (docs/index.typ) based strictly on the structure in TASK.md.",
       "mode": "subagent",
-      "model": "glm-4-7/glm-4-7",
+      "model": "anthropic/claude-opus-4-6",
       "temperature": 0.2,
       "prompt": "{file:./.claude/skills/writer/SKILL.md}",
       "tools": {
@@ -105,7 +105,7 @@
     "math": {
       "description": "Solves mathematical tasks using Jupyter notebook, showing step-by-step solutions with small code cells and explanations.",
       "mode": "subagent",
-      "model": "google/gemini-3.1-pro",
+      "model": "anthropic/claude-opus-4-6",
       "temperature": 0.2,
       "prompt": "{file:./.claude/skills/math/SKILL.md}",
       "tools": {
